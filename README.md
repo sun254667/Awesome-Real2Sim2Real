@@ -412,6 +412,7 @@ Sim-to-real transfer addresses the critical challenge of deploying policies trai
 ## 🔗 Related Awesome Lists
 
 - [AwesomeSim2Real](https://github.com/LongchaoDa/AwesomeSim2Real) — Sim-to-Real Methods in RL
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Bilingual robotics reference covering simulation and sim-to-real software
 
 ---
 
