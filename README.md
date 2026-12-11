@@ -41,6 +41,7 @@ Sim-to-real transfer addresses the critical challenge of deploying policies trai
 
 ## 📚 Surveys & Overvies
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 + **A Survey of Sim-to-Real Methods in RL: Progress, Prospects and Challenges with Foundation Models**
     - Publication: arXiv 2025
     - Highlights: The first taxonomy that formally frames sim-to-real techniques from key elements of the Markov Decision Process (State, Action, Transition, and Reward). Covers comprehensive literature from classic to advanced methods including sim-to-real techniques empowered by foundation models. Summarizes the formal evaluation process of sim-to-real performance with accessible code or benchmarks
